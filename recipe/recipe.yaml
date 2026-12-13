@@ -1,5 +1,5 @@
 context:
-  version: "0.25.2"
+  version: "0.25.3"
 
 package:
   name: numa
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/razvandimescu/numa/archive/v${{ version }}.tar.gz
-  sha256: b2013b0eabd08de21bd2d7430fe59660d3744952446228f3dc746fc66b9d26bc
+  sha256: f8438ea786952ff8544a572e5cc081c7ffba0d61aa2a21145f37fc63a24381b3
 
 build:
   number: 0
